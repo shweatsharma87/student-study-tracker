@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>📚 Study Tracker</h1>
+            <p>Track your learning. Build your future.</p>
+        </div>
+
+        <button id="themeBtn">🌙</button>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Today's Study</h3>
+                <p class="big" id="todayHours">0h 0m</p>
+            </div>
+
+            <div class="card">
+                <h3>Weekly Study</h3>
+                <p class="big" id="weekHours">0h</p>
+            </div>
+
+            <div class="card">
+                <h3>Study Streak</h3>
+                <p class="big">🔥 <span id="streak">0</span> Days</p>
+            </div>
+
+            <div class="card">
+                <h3>Daily Target</h3>
+                <p class="big"><span id="targetDisplay">4</span>h</p>
+            </div>
+
+        </section>
+
+
+        <!-- Timer -->
+        <section class="section">
+
+            <h2>⏱️ Study Timer</h2>
+
+            <div class="timer-box">
+
+                <select id="timerSubject">
+                    <option value="Java">Java</option>
+                    <option value="DSA">DSA</option>
+                    <option value="HTML/CSS">HTML/CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="SQL">SQL</option>
+                </select>
+
+                <div id="timer">00:00:00</div>
+
+                <div class="timer-buttons">
+                    <button id="startBtn">Start</button>
+                    <button id="pauseBtn">Pause</button>
+                    <button id="resetBtn">Reset</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Add Session -->
+        <section class="section">
+
+            <h2>➕ Add Study Session</h2>
+
+            <form id="studyForm">
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Subject e.g. Java"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="hours"
+                    placeholder="Hours"
+                    min="0"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="minutes"
+                    placeholder="Minutes"
+                    min="0"
+                    max="59"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="studyDate"
+                    required
+                >
+
+                <button type="submit">Add Session</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Daily Goals -->
+        <section class="section">
+
+            <div class="section-title">
+                <h2>🎯 Daily Goals</h2>
+                <button id="addGoalBtn">+ Add Goal</button>
+            </div>
+
+            <div id="goalList"></div>
+
+        </section>
+
+
+        <!-- Progress -->
+        <section class="section">
+
+            <h2>📊 Subject Progress</h2>
+
+            <div id="progressList"></div>
+
+        </section>
+
+
+        <!-- History -->
+        <section class="section">
+
+            <div class="section-title">
+                <h2>📅 Study History</h2>
+                <button id="clearBtn" class="danger">Clear All</button>
+            </div>
+
+            <div id="history"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Student Study Tracker • Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
